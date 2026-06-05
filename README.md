@@ -29,7 +29,7 @@ Enter 0 and click "I want this!" to download for free.
 
 ## About the author
 
-Aditya Choksi is passionate about making complex technology accessible to everyone.
+Aditya Choksi is an AI Engineer currently pursuing a PhD in Artificial Intelligence. He is passionate about making complex technology accessible to everyone.
 
 ---
 
